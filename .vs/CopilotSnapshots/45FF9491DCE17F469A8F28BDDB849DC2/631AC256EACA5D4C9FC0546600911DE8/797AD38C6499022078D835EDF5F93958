@@ -1,0 +1,278 @@
+﻿namespace Multimedia_Project
+{
+    partial class Form1
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.components = new System.ComponentModel.Container();
+
+            // Tab Control
+            this.tabControl1 = new System.Windows.Forms.TabControl();
+            this.tabPage1 = new System.Windows.Forms.TabPage();
+            this.tabPage2 = new System.Windows.Forms.TabPage();
+
+            // Tab 1: File Input and Preview
+            this.lblFileInput = new System.Windows.Forms.Label();
+            this.txtFilePath = new System.Windows.Forms.TextBox();
+            this.btnBrowse = new System.Windows.Forms.Button();
+            this.grpFileInfo = new System.Windows.Forms.GroupBox();
+            this.txtFileInfo = new System.Windows.Forms.TextBox();
+            this.btnPlayPreview = new System.Windows.Forms.Button();
+            this.btnStopPreview = new System.Windows.Forms.Button();
+            this.progressBarPreview = new System.Windows.Forms.ProgressBar();
+
+            // Tab 2: Compression Settings and Process
+            this.grpAlgorithm = new System.Windows.Forms.GroupBox();
+            this.cmbAlgorithm = new System.Windows.Forms.ComboBox();
+            this.grpSettings = new System.Windows.Forms.GroupBox();
+            this.lblSampleRate = new System.Windows.Forms.Label();
+            this.numSampleRate = new System.Windows.Forms.NumericUpDown();
+            this.lblBitRate = new System.Windows.Forms.Label();
+            this.numBitRate = new System.Windows.Forms.NumericUpDown();
+            this.lblQuantization = new System.Windows.Forms.Label();
+            this.numQuantization = new System.Windows.Forms.NumericUpDown();
+            this.btnCompress = new System.Windows.Forms.Button();
+            this.btnCancel = new System.Windows.Forms.Button();
+            this.progressBarCompression = new System.Windows.Forms.ProgressBar();
+            this.lblProgress = new System.Windows.Forms.Label();
+            this.chartCompressionRatio = new System.Windows.Forms.PictureBox();
+            this.grpResults = new System.Windows.Forms.GroupBox();
+            this.txtResults = new System.Windows.Forms.TextBox();
+            this.btnSaveCompressed = new System.Windows.Forms.Button();
+            this.btnReset = new System.Windows.Forms.Button();
+
+            // Tab Control Setup
+            this.tabControl1.Controls.Add(this.tabPage1);
+            this.tabControl1.Controls.Add(this.tabPage2);
+            this.tabControl1.Dock = System.Windows.Forms.DockStyle.Fill;
+
+            // Tab Page 1
+            this.tabPage1.Text = "إدخال الملف ومعاينة";
+            this.tabPage1.Controls.Add(this.lblFileInput);
+            this.tabPage1.Controls.Add(this.txtFilePath);
+            this.tabPage1.Controls.Add(this.btnBrowse);
+            this.tabPage1.Controls.Add(this.grpFileInfo);
+            this.tabPage1.Controls.Add(this.btnPlayPreview);
+            this.tabPage1.Controls.Add(this.btnStopPreview);
+            this.tabPage1.Controls.Add(this.progressBarPreview);
+
+            // Tab Page 2
+            this.tabPage2.Text = "ضغط الملف";
+            this.tabPage2.Controls.Add(this.grpAlgorithm);
+            this.tabPage2.Controls.Add(this.grpSettings);
+            this.tabPage2.Controls.Add(this.btnCompress);
+            this.tabPage2.Controls.Add(this.btnCancel);
+            this.tabPage2.Controls.Add(this.progressBarCompression);
+            this.tabPage2.Controls.Add(this.lblProgress);
+            this.tabPage2.Controls.Add(this.chartCompressionRatio);
+            this.tabPage2.Controls.Add(this.grpResults);
+            this.tabPage2.Controls.Add(this.btnSaveCompressed);
+            this.tabPage2.Controls.Add(this.btnReset);
+
+            // Label
+            this.lblFileInput.AutoSize = true;
+            this.lblFileInput.Location = new System.Drawing.Point(12, 12);
+            this.lblFileInput.Text = "اختر ملف صوتي:";
+
+            // TextBox for file path
+            this.txtFilePath.Location = new System.Drawing.Point(12, 35);
+            this.txtFilePath.Size = new System.Drawing.Size(400, 24);
+            this.txtFilePath.AllowDrop = true;
+            this.txtFilePath.DragEnter += new System.Windows.Forms.DragEventHandler(this.TxtFilePath_DragEnter);
+            this.txtFilePath.DragDrop += new System.Windows.Forms.DragEventHandler(this.TxtFilePath_DragDrop);
+
+            // Browse button
+            this.btnBrowse.Location = new System.Drawing.Point(420, 35);
+            this.btnBrowse.Size = new System.Drawing.Size(100, 24);
+            this.btnBrowse.Text = "استعراض";
+            this.btnBrowse.Click += new System.EventHandler(this.BtnBrowse_Click);
+
+            // File Info Group
+            this.grpFileInfo.Location = new System.Drawing.Point(12, 70);
+            this.grpFileInfo.Size = new System.Drawing.Size(508, 200);
+            this.grpFileInfo.Text = "معلومات الملف";
+            this.grpFileInfo.Controls.Add(this.txtFileInfo);
+
+            this.txtFileInfo.Location = new System.Drawing.Point(6, 20);
+            this.txtFileInfo.Size = new System.Drawing.Size(496, 174);
+            this.txtFileInfo.Multiline = true;
+            this.txtFileInfo.ReadOnly = true;
+            this.txtFileInfo.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
+
+            // Preview buttons
+            this.btnPlayPreview.Location = new System.Drawing.Point(12, 280);
+            this.btnPlayPreview.Size = new System.Drawing.Size(100, 30);
+            this.btnPlayPreview.Text = "▶ تشغيل";
+            this.btnPlayPreview.Click += new System.EventHandler(this.BtnPlayPreview_Click);
+
+            this.btnStopPreview.Location = new System.Drawing.Point(120, 280);
+            this.btnStopPreview.Size = new System.Drawing.Size(100, 30);
+            this.btnStopPreview.Text = "⏹ إيقاف";
+            this.btnStopPreview.Click += new System.EventHandler(this.BtnStopPreview_Click);
+
+            this.progressBarPreview.Location = new System.Drawing.Point(12, 320);
+            this.progressBarPreview.Size = new System.Drawing.Size(508, 30);
+
+            // Algorithm Group
+            this.grpAlgorithm.Location = new System.Drawing.Point(12, 12);
+            this.grpAlgorithm.Size = new System.Drawing.Size(508, 60);
+            this.grpAlgorithm.Text = "اختر خوارزمية الضغط";
+            this.grpAlgorithm.Controls.Add(this.cmbAlgorithm);
+
+            this.cmbAlgorithm.Location = new System.Drawing.Point(6, 25);
+            this.cmbAlgorithm.Size = new System.Drawing.Size(496, 24);
+            this.cmbAlgorithm.SelectedIndexChanged += new System.EventHandler(this.CmbAlgorithm_SelectedIndexChanged);
+
+            // Settings Group
+            this.grpSettings.Location = new System.Drawing.Point(12, 80);
+            this.grpSettings.Size = new System.Drawing.Size(508, 120);
+            this.grpSettings.Text = "إعدادات الضغط";
+            this.grpSettings.Controls.Add(this.lblSampleRate);
+            this.grpSettings.Controls.Add(this.numSampleRate);
+            this.grpSettings.Controls.Add(this.lblBitRate);
+            this.grpSettings.Controls.Add(this.numBitRate);
+            this.grpSettings.Controls.Add(this.lblQuantization);
+            this.grpSettings.Controls.Add(this.numQuantization);
+
+            this.lblSampleRate.AutoSize = true;
+            this.lblSampleRate.Location = new System.Drawing.Point(6, 25);
+            this.lblSampleRate.Text = "معدل أخذ العينات (Hz):";
+
+            this.numSampleRate.Location = new System.Drawing.Point(200, 23);
+            this.numSampleRate.Size = new System.Drawing.Size(100, 24);
+            this.numSampleRate.Value = 44100;
+
+            this.lblBitRate.AutoSize = true;
+            this.lblBitRate.Location = new System.Drawing.Point(6, 55);
+            this.lblBitRate.Text = "معدل البت (kbps):";
+
+            this.numBitRate.Location = new System.Drawing.Point(200, 53);
+            this.numBitRate.Size = new System.Drawing.Size(100, 24);
+            this.numBitRate.Value = 128;
+
+            this.lblQuantization.AutoSize = true;
+            this.lblQuantization.Location = new System.Drawing.Point(6, 85);
+            this.lblQuantization.Text = "مستويات التكميم:";
+
+            this.numQuantization.Location = new System.Drawing.Point(200, 83);
+            this.numQuantization.Size = new System.Drawing.Size(100, 24);
+            this.numQuantization.Value = 256;
+
+            // Compression button
+            this.btnCompress.Location = new System.Drawing.Point(12, 210);
+            this.btnCompress.Size = new System.Drawing.Size(100, 30);
+            this.btnCompress.Text = "ابدأ الضغط";
+            this.btnCompress.Click += new System.EventHandler(this.BtnCompress_Click);
+
+            // Cancel button
+            this.btnCancel.Location = new System.Drawing.Point(120, 210);
+            this.btnCancel.Size = new System.Drawing.Size(100, 30);
+            this.btnCancel.Text = "إلغاء";
+            this.btnCancel.Enabled = false;
+            this.btnCancel.Click += new System.EventHandler(this.BtnCancel_Click);
+
+            // Progress bar
+            this.progressBarCompression.Location = new System.Drawing.Point(12, 250);
+            this.progressBarCompression.Size = new System.Drawing.Size(508, 30);
+
+            // Progress label
+            this.lblProgress.AutoSize = true;
+            this.lblProgress.Location = new System.Drawing.Point(12, 285);
+            this.lblProgress.Text = "جاهز";
+
+            // Chart
+            this.chartCompressionRatio.Location = new System.Drawing.Point(12, 310);
+            this.chartCompressionRatio.Size = new System.Drawing.Size(250, 150);
+            this.chartCompressionRatio.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+
+            // Results Group
+            this.grpResults.Location = new System.Drawing.Point(270, 310);
+            this.grpResults.Size = new System.Drawing.Size(250, 150);
+            this.grpResults.Text = "تقرير النتائج";
+            this.grpResults.Controls.Add(this.txtResults);
+
+            this.txtResults.Location = new System.Drawing.Point(6, 20);
+            this.txtResults.Size = new System.Drawing.Size(238, 124);
+            this.txtResults.Multiline = true;
+            this.txtResults.ReadOnly = true;
+            this.txtResults.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
+
+            // Save button
+            this.btnSaveCompressed.Location = new System.Drawing.Point(12, 470);
+            this.btnSaveCompressed.Size = new System.Drawing.Size(120, 30);
+            this.btnSaveCompressed.Text = "حفظ الملف المضغوط";
+            this.btnSaveCompressed.Click += new System.EventHandler(this.BtnSaveCompressed_Click);
+
+            // Reset button
+            this.btnReset.Location = new System.Drawing.Point(400, 470);
+            this.btnReset.Size = new System.Drawing.Size(120, 30);
+            this.btnReset.Text = "إعادة ضبط";
+            this.btnReset.Click += new System.EventHandler(this.BtnReset_Click);
+
+            // Main Form
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(1000, 600);
+            this.Controls.Add(this.tabControl1);
+            this.Text = "تطبيق ضغط الملفات الصوتية - Audio Compression Application";
+            this.Icon = System.Drawing.SystemIcons.Asterisk;
+            this.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+        }
+
+        #endregion
+
+        private System.Windows.Forms.TabControl tabControl1;
+        private System.Windows.Forms.TabPage tabPage1;
+        private System.Windows.Forms.TabPage tabPage2;
+        private System.Windows.Forms.Label lblFileInput;
+        private System.Windows.Forms.TextBox txtFilePath;
+        private System.Windows.Forms.Button btnBrowse;
+        private System.Windows.Forms.GroupBox grpFileInfo;
+        private System.Windows.Forms.TextBox txtFileInfo;
+        private System.Windows.Forms.Button btnPlayPreview;
+        private System.Windows.Forms.Button btnStopPreview;
+        private System.Windows.Forms.ProgressBar progressBarPreview;
+        private System.Windows.Forms.GroupBox grpAlgorithm;
+        private System.Windows.Forms.ComboBox cmbAlgorithm;
+        private System.Windows.Forms.GroupBox grpSettings;
+        private System.Windows.Forms.Label lblSampleRate;
+        private System.Windows.Forms.NumericUpDown numSampleRate;
+        private System.Windows.Forms.Label lblBitRate;
+        private System.Windows.Forms.NumericUpDown numBitRate;
+        private System.Windows.Forms.Label lblQuantization;
+        private System.Windows.Forms.NumericUpDown numQuantization;
+        private System.Windows.Forms.Button btnCompress;
+        private System.Windows.Forms.Button btnCancel;
+        private System.Windows.Forms.ProgressBar progressBarCompression;
+        private System.Windows.Forms.Label lblProgress;
+        private System.Windows.Forms.PictureBox chartCompressionRatio;
+        private System.Windows.Forms.GroupBox grpResults;
+        private System.Windows.Forms.TextBox txtResults;
+        private System.Windows.Forms.Button btnSaveCompressed;
+        private System.Windows.Forms.Button btnReset;
+    }
+}
+

@@ -1,0 +1,56 @@
+        private void InitializeApplication()
+        {
+            wavePlayer = new WaveOutEvent();
+            audioProcessor = new AudioProcessor();
+
+            // Initialize playback timer
+            playbackTimer = new System.Windows.Forms.Timer();
+            playbackTimer.Interval = 100;
+            playbackTimer.Tick += PlaybackTimer_Tick;
+
+            // Initialize algorithms
+            algorithms = new List<CompressionAlgorithm>
+            {
+                new FLACAlgorithm(),
+                new MP3Algorithm(),
+                new AACAlgorithm()
+            };
+
+            // Populate algorithm combo box
+            this.cmbAlgorithm.Items.Clear();
+            foreach (var algo in algorithms)
+            {
+                this.cmbAlgorithm.Items.Add(algo.Name);
+            }
+            this.cmbAlgorithm.SelectedIndex = 0;
+
+            // Configure drag & drop
+            this.AllowDrop = true;
+            this.DragEnter += Form1_DragEnter;
+            this.DragDrop += Form1_DragDrop;
+            this.txtFilePath.AllowDrop = true;
+
+            // ============ ÅÖÇÝÉ ÊÃËíÑÇÊ ÇáÜ Hover ============
+            AddButtonHoverEffect(this.btnBrowse, System.Drawing.Color.FromArgb(0, 82, 164));
+            AddButtonHoverEffect(this.btnPlayPreview, System.Drawing.Color.FromArgb(56, 142, 60));
+            AddButtonHoverEffect(this.btnStopPreview, System.Drawing.Color.FromArgb(211, 47, 47));
+            AddButtonHoverEffect(this.btnCompress, System.Drawing.Color.FromArgb(56, 142, 60));
+            AddButtonHoverEffect(this.btnCancel, System.Drawing.Color.FromArgb(211, 47, 47));
+            AddButtonHoverEffect(this.btnSaveCompressed, System.Drawing.Color.FromArgb(13, 110, 200));
+            AddButtonHoverEffect(this.btnReset, System.Drawing.Color.FromArgb(211, 47, 47));
+        }
+
+        private void AddButtonHoverEffect(Button button, System.Drawing.Color hoverColor)
+        {
+            System.Drawing.Color originalColor = button.BackColor;
+
+            button.MouseEnter += (s, e) =>
+            {
+                ((Button)s).BackColor = hoverColor;
+            };
+
+            button.MouseLeave += (s, e) =>
+            {
+                ((Button)s).BackColor = originalColor;
+            };
+        }

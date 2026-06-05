@@ -1,0 +1,172 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{423CE288-B7FC-461B-B47E-9D2A5DC6AFD5}|Multimedia_Project.csproj|c:\\users\\amerbarhouk\\source\\repos\\multimedia_project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{423CE288-B7FC-461B-B47E-9D2A5DC6AFD5}|Multimedia_Project.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{423CE288-B7FC-461B-B47E-9D2A5DC6AFD5}|Multimedia_Project.csproj|c:\\users\\amerbarhouk\\source\\repos\\multimedia_project\\form1.cs (\u0625\u0636\u0627\u0641\u0629 \u0647\u0630\u0627 \u0627\u0644\u0643\u0648\u062F \u0641\u064A initializeapplication)||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{423CE288-B7FC-461B-B47E-9D2A5DC6AFD5}|Multimedia_Project.csproj|solutionrelative:form1.cs (\u0625\u0636\u0627\u0641\u0629 \u0647\u0630\u0627 \u0627\u0644\u0643\u0648\u062F \u0641\u064A initializeapplication)||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{423CE288-B7FC-461B-B47E-9D2A5DC6AFD5}|Multimedia_Project.csproj|C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{423CE288-B7FC-461B-B47E-9D2A5DC6AFD5}|Multimedia_Project.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{423CE288-B7FC-461B-B47E-9D2A5DC6AFD5}|Multimedia_Project.csproj|c:\\users\\amerbarhouk\\source\\repos\\multimedia_project\\audioprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{423CE288-B7FC-461B-B47E-9D2A5DC6AFD5}|Multimedia_Project.csproj|solutionrelative:audioprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{423CE288-B7FC-461B-B47E-9D2A5DC6AFD5}|Multimedia_Project.csproj|C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\audiocompressionalgorithms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{423CE288-B7FC-461B-B47E-9D2A5DC6AFD5}|Multimedia_Project.csproj|solutionrelative:audiocompressionalgorithms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{423CE288-B7FC-461B-B47E-9D2A5DC6AFD5}|Multimedia_Project.csproj|c:\\users\\amerbarhouk\\source\\repos\\multimedia_project\\form1.cs (btnsavecompressed_click method)||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{423CE288-B7FC-461B-B47E-9D2A5DC6AFD5}|Multimedia_Project.csproj|solutionrelative:form1.cs (btnsavecompressed_click method)||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{423CE288-B7FC-461B-B47E-9D2A5DC6AFD5}|Multimedia_Project.csproj|c:\\users\\amerbarhouk\\source\\repos\\multimedia_project\\compressionclasses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{423CE288-B7FC-461B-B47E-9D2A5DC6AFD5}|Multimedia_Project.csproj|solutionrelative:compressionclasses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{423CE288-B7FC-461B-B47E-9D2A5DC6AFD5}|Multimedia_Project.csproj|C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\audiofileprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{423CE288-B7FC-461B-B47E-9D2A5DC6AFD5}|Multimedia_Project.csproj|solutionrelative:audiofileprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{423CE288-B7FC-461B-B47E-9D2A5DC6AFD5}|Multimedia_Project.csproj|C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{423CE288-B7FC-461B-B47E-9D2A5DC6AFD5}|Multimedia_Project.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs (\u0625\u0636\u0627\u0641\u0629 \u0647\u0630\u0627 \u0627\u0644\u0643\u0648\u062F \u0641\u064A InitializeApplication)",
+              "DocumentMoniker": "C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\Form1.cs (\u0625\u0636\u0627\u0641\u0629 \u0647\u0630\u0627 \u0627\u0644\u0643\u0648\u062F \u0641\u064A InitializeApplication)",
+              "RelativeDocumentMoniker": "Form1.cs (\u0625\u0636\u0627\u0641\u0629 \u0647\u0630\u0627 \u0627\u0644\u0643\u0648\u062F \u0641\u064A InitializeApplication)",
+              "ToolTip": "C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\Form1.cs (\u0625\u0636\u0627\u0641\u0629 \u0647\u0630\u0627 \u0627\u0644\u0643\u0648\u062F \u0641\u064A InitializeApplication)",
+              "RelativeToolTip": "Form1.cs (\u0625\u0636\u0627\u0641\u0629 \u0647\u0630\u0627 \u0627\u0644\u0643\u0648\u062F \u0641\u064A InitializeApplication)",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAADcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-05T17:46:16.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AudioProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\AudioProcessor.cs",
+              "RelativeDocumentMoniker": "AudioProcessor.cs",
+              "ToolTip": "C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\AudioProcessor.cs",
+              "RelativeToolTip": "AudioProcessor.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAiwAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T15:39:56.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs (BtnSaveCompressed_Click method)",
+              "DocumentMoniker": "C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\Form1.cs (BtnSaveCompressed_Click method)",
+              "RelativeDocumentMoniker": "Form1.cs (BtnSaveCompressed_Click method)",
+              "ToolTip": "C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\Form1.cs (BtnSaveCompressed_Click method)",
+              "RelativeToolTip": "Form1.cs (BtnSaveCompressed_Click method)",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAOEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-05T16:05:04.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAewKwAAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T15:04:11.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAYwE4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T15:03:45.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AudioCompressionAlgorithms.cs",
+              "DocumentMoniker": "C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\AudioCompressionAlgorithms.cs",
+              "RelativeDocumentMoniker": "AudioCompressionAlgorithms.cs",
+              "ToolTip": "C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\AudioCompressionAlgorithms.cs",
+              "RelativeToolTip": "AudioCompressionAlgorithms.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwCIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T15:03:00.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AudioFileProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\AudioFileProcessor.cs",
+              "RelativeDocumentMoniker": "AudioFileProcessor.cs",
+              "ToolTip": "C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\AudioFileProcessor.cs",
+              "RelativeToolTip": "AudioFileProcessor.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAnwCMAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T15:03:21.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CompressionClasses.cs",
+              "DocumentMoniker": "C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\CompressionClasses.cs",
+              "RelativeDocumentMoniker": "CompressionClasses.cs",
+              "ToolTip": "C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\CompressionClasses.cs",
+              "RelativeToolTip": "CompressionClasses.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswBMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T15:40:11.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\amerbarhouk\\source\\repos\\Multimedia_Project\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T14:59:47.564Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

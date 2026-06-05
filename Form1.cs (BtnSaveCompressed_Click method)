@@ -1,0 +1,226 @@
+        private void BtnSaveCompressed_Click(object sender, EventArgs e)
+        {
+            if (lastCompressionResult == null)
+            {
+                MessageBox.Show("·«  ÊÃœ »Ì«‰«  „÷€Êÿ… ··Õ›Ÿ", " ‰»ÌÂ", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            try
+            {
+                using (SaveFileDialog sfd = new SaveFileDialog())
+                {
+                    var selectedAlgorithm = algorithms[this.cmbAlgorithm.SelectedIndex];
+
+                    //  ⁄ÌÌ‰ ’Ì€… «·Õ›Ÿ »‰«¡ ⁄·Ï «·ŒÊ«—“„Ì…
+                    string extension = selectedAlgorithm.FileExtension;
+                    string fileNameWithoutExt = Path.GetFileNameWithoutExtension(currentAudioInfo.FilePath);
+
+                    sfd.Filter = $"’Ì€… {selectedAlgorithm.Name} (*{extension})|*{extension}|Ã„Ì⁄ «·„·›«  (*.*)|*.*";
+                    sfd.FileName = fileNameWithoutExt + "_compressed" + extension;
+                    sfd.DefaultExt = extension;
+
+                    if (sfd.ShowDialog() == DialogResult.OK)
+                    {
+                        // Õ›Ÿ «·„·›
+                        audioProcessor.WriteCompressedFile(
+                            sfd.FileName,
+                            lastCompressionResult.CompressedData,
+                            currentAudioInfo,
+                            new CompressionSettings
+                            {
+                                Algorithm = selectedAlgorithm,
+                                SampleRate = (int)this.numSampleRate.Value,
+                                BitRate = (int)this.numBitRate.Value,
+                                QuantizationLevels = (int)this.numQuantization.Value,
+                                Channels = currentAudioInfo.Channels
+                            });
+
+                        MessageBox.Show($" „ Õ›Ÿ «·„·› »‰Ã«Õ:\n{sfd.FileName}\n\nÕÃ„ «·„·› «·„÷€Êÿ: {new FileInfo(sfd.FileName).Length / 1024.0:F2} KB", 
+                            "‰Ã«Õ", MessageBoxButtons.OK, MessageBoxIcon.Information);
+
+                        //  ‘€Ì· «·„·› «·„÷€Êÿ „»«‘—…
+                        if (MessageBox.Show("Â·  —Ìœ  ‘€Ì· «·„·› «·„÷€Êÿ «·¬‰ø", " ‘€Ì· «·„·›", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
+                        {
+                            PlayCompressedFile(sfd.FileName);
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Œÿ√ ›Ì Õ›Ÿ «·„·›:\n{ex.Message}", "Œÿ√", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void PlayCompressedFile(string filePath)
+        {
+            try
+            {
+                if (wavePlayer.PlaybackState == PlaybackState.Playing)
+                {
+                    wavePlayer.Stop();
+                }
+
+                audioFileReader = new AudioFileReader(filePath);
+                wavePlayer.Init(audioFileReader);
+                wavePlayer.Play();
+
+                this.lblProgress.Text = "Ã«—Ì  ‘€Ì· «·„·› «·„÷€Êÿ...";
+                this.btnPlayPreview.Enabled = false;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Œÿ√ ›Ì  ‘€Ì· «·„·› «·„÷€Êÿ:\n{ex.Message}", "Œÿ√", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }        private void BtnSaveCompressed_Click(object sender, EventArgs e)
+        {
+            if (lastCompressionResult == null)
+            {
+                MessageBox.Show("·«  ÊÃœ »Ì«‰«  „÷€Êÿ… ··Õ›Ÿ", " ‰»ÌÂ", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            try
+            {
+                using (SaveFileDialog sfd = new SaveFileDialog())
+                {
+                    var selectedAlgorithm = algorithms[this.cmbAlgorithm.SelectedIndex];
+
+                    //  ⁄ÌÌ‰ ’Ì€… «·Õ›Ÿ »‰«¡ ⁄·Ï «·ŒÊ«—“„Ì…
+                    string extension = selectedAlgorithm.FileExtension;
+                    string fileNameWithoutExt = Path.GetFileNameWithoutExtension(currentAudioInfo.FilePath);
+
+                    sfd.Filter = $"’Ì€… {selectedAlgorithm.Name} (*{extension})|*{extension}|Ã„Ì⁄ «·„·›«  (*.*)|*.*";
+                    sfd.FileName = fileNameWithoutExt + "_compressed" + extension;
+                    sfd.DefaultExt = extension;
+
+                    if (sfd.ShowDialog() == DialogResult.OK)
+                    {
+                        // Õ›Ÿ «·„·›
+                        audioProcessor.WriteCompressedFile(
+                            sfd.FileName,
+                            lastCompressionResult.CompressedData,
+                            currentAudioInfo,
+                            new CompressionSettings
+                            {
+                                Algorithm = selectedAlgorithm,
+                                SampleRate = (int)this.numSampleRate.Value,
+                                BitRate = (int)this.numBitRate.Value,
+                                QuantizationLevels = (int)this.numQuantization.Value,
+                                Channels = currentAudioInfo.Channels
+                            });
+
+                        MessageBox.Show($" „ Õ›Ÿ «·„·› »‰Ã«Õ:\n{sfd.FileName}\n\nÕÃ„ «·„·› «·„÷€Êÿ: {new FileInfo(sfd.FileName).Length / 1024.0:F2} KB", 
+                            "‰Ã«Õ", MessageBoxButtons.OK, MessageBoxIcon.Information);
+
+                        //  ‘€Ì· «·„·› «·„÷€Êÿ „»«‘—…
+                        if (MessageBox.Show("Â·  —Ìœ  ‘€Ì· «·„·› «·„÷€Êÿ «·¬‰ø", " ‘€Ì· «·„·›", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
+                        {
+                            PlayCompressedFile(sfd.FileName);
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Œÿ√ ›Ì Õ›Ÿ «·„·›:\n{ex.Message}", "Œÿ√", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void PlayCompressedFile(string filePath)
+        {
+            try
+            {
+                if (wavePlayer.PlaybackState == PlaybackState.Playing)
+                {
+                    wavePlayer.Stop();
+                }
+
+                audioFileReader = new AudioFileReader(filePath);
+                wavePlayer.Init(audioFileReader);
+                wavePlayer.Play();
+
+                this.lblProgress.Text = "Ã«—Ì  ‘€Ì· «·„·› «·„÷€Êÿ...";
+                this.btnPlayPreview.Enabled = false;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Œÿ√ ›Ì  ‘€Ì· «·„·› «·„÷€Êÿ:\n{ex.Message}", "Œÿ√", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }        private void BtnSaveCompressed_Click(object sender, EventArgs e)
+        {
+            if (lastCompressionResult == null)
+            {
+                MessageBox.Show("·«  ÊÃœ »Ì«‰«  „÷€Êÿ… ··Õ›Ÿ", " ‰»ÌÂ", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            try
+            {
+                using (SaveFileDialog sfd = new SaveFileDialog())
+                {
+                    var selectedAlgorithm = algorithms[this.cmbAlgorithm.SelectedIndex];
+
+                    //  ⁄ÌÌ‰ ’Ì€… «·Õ›Ÿ »‰«¡ ⁄·Ï «·ŒÊ«—“„Ì…
+                    string extension = selectedAlgorithm.FileExtension;
+                    string fileNameWithoutExt = Path.GetFileNameWithoutExtension(currentAudioInfo.FilePath);
+
+                    sfd.Filter = $"’Ì€… {selectedAlgorithm.Name} (*{extension})|*{extension}|Ã„Ì⁄ «·„·›«  (*.*)|*.*";
+                    sfd.FileName = fileNameWithoutExt + "_compressed" + extension;
+                    sfd.DefaultExt = extension;
+
+                    if (sfd.ShowDialog() == DialogResult.OK)
+                    {
+                        // Õ›Ÿ «·„·›
+                        audioProcessor.WriteCompressedFile(
+                            sfd.FileName,
+                            lastCompressionResult.CompressedData,
+                            currentAudioInfo,
+                            new CompressionSettings
+                            {
+                                Algorithm = selectedAlgorithm,
+                                SampleRate = (int)this.numSampleRate.Value,
+                                BitRate = (int)this.numBitRate.Value,
+                                QuantizationLevels = (int)this.numQuantization.Value,
+                                Channels = currentAudioInfo.Channels
+                            });
+
+                        MessageBox.Show($" „ Õ›Ÿ «·„·› »‰Ã«Õ:\n{sfd.FileName}\n\nÕÃ„ «·„·› «·„÷€Êÿ: {new FileInfo(sfd.FileName).Length / 1024.0:F2} KB", 
+                            "‰Ã«Õ", MessageBoxButtons.OK, MessageBoxIcon.Information);
+
+                        //  ‘€Ì· «·„·› «·„÷€Êÿ „»«‘—…
+                        if (MessageBox.Show("Â·  —Ìœ  ‘€Ì· «·„·› «·„÷€Êÿ «·¬‰ø", " ‘€Ì· «·„·›", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
+                        {
+                            PlayCompressedFile(sfd.FileName);
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Œÿ√ ›Ì Õ›Ÿ «·„·›:\n{ex.Message}", "Œÿ√", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void PlayCompressedFile(string filePath)
+        {
+            try
+            {
+                if (wavePlayer.PlaybackState == PlaybackState.Playing)
+                {
+                    wavePlayer.Stop();
+                }
+
+                audioFileReader = new AudioFileReader(filePath);
+                wavePlayer.Init(audioFileReader);
+                wavePlayer.Play();
+
+                this.lblProgress.Text = "Ã«—Ì  ‘€Ì· «·„·› «·„÷€Êÿ...";
+                this.btnPlayPreview.Enabled = false;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Œÿ√ ›Ì  ‘€Ì· «·„·› «·„÷€Êÿ:\n{ex.Message}", "Œÿ√", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
